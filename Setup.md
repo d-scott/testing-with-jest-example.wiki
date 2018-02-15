@@ -9,7 +9,7 @@ The Jest documentation states that `babel-jest` is installed as part of Jest, so
 Add a `jest.config.js` file to your root folder:
 ```javascript
 module.exports = {
-    testRegex: "/test/.*test.js$"
+    testRegex: "/test/.*test.js"
 };
 ```
 
