@@ -4,15 +4,6 @@ npm i -D jest babel-jest
 ```
 The Jest documentation states that `babel-jest` is installed as part of Jest, so you shouldn't have to install it manually. However, I found that unless I explicitly installed it as above, Jest would not be able to interpret `import` & `export` statements.
 
-### Configure Jest:
-
-Add a `jest.config.js` file to your root folder:
-```javascript
-module.exports = {
-    testRegex: "/test/.*test.js"
-};
-```
-
 ### Write a test:
 
 Create a `tests/MyFirstTest.test.js` file:
