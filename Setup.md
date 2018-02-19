@@ -32,7 +32,7 @@ npm test
 
 ### Woop:
 
-```bash
+```
 PASS  test/MyFirstTest.test.js
   My First Test
     ✓ should run a test (4ms)
