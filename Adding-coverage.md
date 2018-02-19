@@ -39,4 +39,4 @@ Process finished with exit code 0
 ```
 
 ### Woop:
-You now have coverage information that you can open in a browser (just open `coverage/lcov-report/index.html` in your browser of choice). How easy was that!
+You now have coverage information that you can view in a browser (just open `coverage/lcov-report/index.html` in your browser of choice). How easy was that!
