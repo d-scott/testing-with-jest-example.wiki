@@ -46,3 +46,36 @@ describe('Person', () => {
 
 });
 ```
+
+### Run the tests again:
+```bash
+npm test
+```
+Output:
+```
+ PASS  test/Person.test.js
+  Person
+    before setting name
+      ✓ should return a name object with undefined properties (5ms)
+      ✓ should say hello without an introduction (1ms)
+    after setting name
+      ✓ should return a name object with defined properties (1ms)
+      ✓ should say hello with an introduction
+
+-----------|----------|----------|----------|----------|-------------------|
+File       |  % Stmts | % Branch |  % Funcs |  % Lines | Uncovered Line #s |
+-----------|----------|----------|----------|----------|-------------------|
+All files  |      100 |      100 |      100 |      100 |                   |
+ Person.js |      100 |      100 |      100 |      100 |                   |
+-----------|----------|----------|----------|----------|-------------------|
+Test Suites: 2 passed, 2 total
+Tests:       5 passed, 5 total
+Snapshots:   0 total
+Time:        1.957s
+Ran all test suites.
+
+Process finished with exit code 0
+```
+
+### Woop:
+You should now have what all Javascript developers strive for; 100% test coverage!
