@@ -6,4 +6,14 @@
 
 [Adding test coverage](https://github.com/d-scott/testing-with-jest-example/wiki/Adding-coverage)
 
-[Getting 100% coverage](https://github.com/d-scott/testing-with-jest-example/wiki/100%25-Coverage)
+[Getting 100% coverage](https://github.com/d-scott/testing-with-jest-example/wiki/100%25-coverage)
+
+[Async testing WIP](https://github.com/d-scott/testing-with-jest-example/wiki/Async-testing)
+
+[Mock functions WIP](https://github.com/d-scott/testing-with-jest-example/wiki/Mock-functions)
+
+[Mock classes WIP](https://github.com/d-scott/testing-with-jest-example/wiki/Mock-classes)
+
+[Mock dependencies WIP](https://github.com/d-scott/testing-with-jest-example/wiki/Mock-dependencies)
+
+[Testing React components WIP](https://github.com/d-scott/testing-with-jest-example/wiki/Testing-React-components)
