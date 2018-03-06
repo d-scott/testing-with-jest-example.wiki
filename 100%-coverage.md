@@ -78,4 +78,4 @@ Process finished with exit code 0
 ```
 
 ### Woop:
-You should now have what all Javascript developers strive for; 100% test coverage! We're going to try and keep it at 100% from now on :)
+You now have what all Javascript developers strive for; 100% test coverage! We're going to try and keep it at 100% from now on :)
