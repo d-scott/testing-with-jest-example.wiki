@@ -29,7 +29,7 @@ class Person {
     sayHello() {
         let result = 'Hello';
         if (this._firstName) {
-            result = `${result}, my name is ${this._firstName}`;
+            result = `${result}, my name is ${this._firstName} ${this._lastName}`;
         }
         return result;
     }
@@ -47,15 +47,19 @@ import Person from '../src/Person';
 describe('Person', () => {
     let instance = new Person();
 
-    it('should return a name object with undefined props if name hasn\'t been set', () => {
-        expect(instance.name).toEqual({
-            first: undefined,
-            last: undefined
-        });
-    });
+    describe('before setting name', () => {
 
-    it('should say hello without an introduction if name hasn\'t been set', () => {
-        expect(instance.sayHello()).toEqual('Hello');
+        it('should return a name object with undefined properties', () => {
+            expect(instance.name).toEqual({
+                first: undefined,
+                last: undefined
+            });
+        });
+
+        it('should say hello without an introduction', () => {
+            expect(instance.sayHello()).toEqual('Hello');
+        });
+
     });
 });
 ```
