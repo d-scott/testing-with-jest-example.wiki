@@ -43,3 +43,5 @@ Snapshots:   0 total
 Time:        7.426s
 Ran all test suites.
 ```
+
+You have Jest up and running!
