@@ -47,3 +47,37 @@ it('should eventually call the callback', done => {
     instance.callMeWhenYouGetHome(cb);
 });
 ```
+
+### Listener:
+The same method will obviously work for listeners too if you were testing a class that emitted events. Let's see what that might look like for clarity. Modify `Person` so it extends `EventEmitter`:
+```javascript
+...
+import {EventEmitter} from 'events';
+
+class Person extends EventEmitter {
+...
+```
+And add a `goHome` method that will trigger an event on a timeout:
+```javascript
+goHome() {
+    setTimeout(() => {
+        this.emit('IAmHomeEvent');
+    }, 1000);
+}
+```
+
+Now add a test:
+```javascript
+describe('notifyMeWhenYouGetHome', () => {
+
+    it('should eventually call the listener', () => {
+        const cb = jest.fn();
+        instance.on('IAmHomeEvent', cb);
+        instance.goHome();
+        jest.runAllTimers();
+        expect(cb).toBeCalled();
+    });
+
+});
+```
+All tests should be passing and you should still have 100% coverage.
