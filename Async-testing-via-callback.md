@@ -21,7 +21,7 @@ callMeWhenYouGetHome(cb) {
 ```
 All this does is sets a timeout within which we call our callback.
 
-Now add a test for `callMeWhenYouGetHome`:
+Now add a test for `callMeWhenYouGetHome`. We're going to make use of Jest's mocking abilities here by using the built in `jest.fn()` method ([MORE INFO HERE](https://facebook.github.io/jest/docs/en/mock-functions.html)) to generate our callback:
 ```javascript
 describe('callMeWhenYouGetHome', () => {
 
