@@ -8,7 +8,7 @@
 
 [Getting 100% coverage](https://github.com/d-scott/testing-with-jest-example/wiki/100%25-coverage)
 
-[Async testing WIP](https://github.com/d-scott/testing-with-jest-example/wiki/Async-testing)
+[Async testing via callbacks](https://github.com/d-scott/testing-with-jest-example/wiki/Async-testing-via-callback)
 
 [Mock functions WIP](https://github.com/d-scott/testing-with-jest-example/wiki/Mock-functions)
 
