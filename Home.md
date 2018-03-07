@@ -3,7 +3,7 @@ Contents:
 * [Writing a proper test](https://github.com/d-scott/testing-with-jest-example/wiki/Proper-tests)
 * [Adding test coverage](https://github.com/d-scott/testing-with-jest-example/wiki/Adding-coverage)
 * [Getting 100% coverage](https://github.com/d-scott/testing-with-jest-example/wiki/100%25-coverage)
-* [Async testing WIP](https://github.com/d-scott/testing-with-jest-example/wiki/Async-testing)
+* [Async testing via callbacks](https://github.com/d-scott/testing-with-jest-example/wiki/Async-testing-via-callback)
 * [Mock functions WIP](https://github.com/d-scott/testing-with-jest-example/wiki/Mock-functions)
 * [Mock classes WIP](https://github.com/d-scott/testing-with-jest-example/wiki/Mock-classes)
 * [Mock dependencies WIP](https://github.com/d-scott/testing-with-jest-example/wiki/Mock-dependencies)
