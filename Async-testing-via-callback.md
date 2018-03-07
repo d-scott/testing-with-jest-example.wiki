@@ -57,9 +57,9 @@ import {EventEmitter} from 'events';
 class Person extends EventEmitter {
 ...
 ```
-And add a `goHome` method that will trigger an event on a timeout:
+And add a `notifyMeWhenYouGetHome` method that will trigger an event on a timeout:
 ```javascript
-goHome() {
+notifyMeWhenYouGetHome() {
     setTimeout(() => {
         this.emit('IAmHomeEvent');
     }, 1000);
@@ -73,7 +73,7 @@ describe('notifyMeWhenYouGetHome', () => {
     it('should eventually call the listener', () => {
         const cb = jest.fn();
         instance.on('IAmHomeEvent', cb);
-        instance.goHome();
+        instance.notifyMeWhenYouGetHome();
         jest.runAllTimers();
         expect(cb).toBeCalled();
     });
