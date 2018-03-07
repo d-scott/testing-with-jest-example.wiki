@@ -4,6 +4,7 @@ Contents:
 * [Adding test coverage](https://github.com/d-scott/testing-with-jest-example/wiki/Adding-coverage)
 * [Getting 100% coverage](https://github.com/d-scott/testing-with-jest-example/wiki/100%25-coverage)
 * [Async testing via callbacks](https://github.com/d-scott/testing-with-jest-example/wiki/Async-testing-via-callback)
+* [Async testing via Promises](https://github.com/d-scott/testing-with-jest-example/wiki/Async-testing-via-promise)
 * [Mock functions WIP](https://github.com/d-scott/testing-with-jest-example/wiki/Mock-functions)
 * [Mock classes WIP](https://github.com/d-scott/testing-with-jest-example/wiki/Mock-classes)
 * [Mock dependencies WIP](https://github.com/d-scott/testing-with-jest-example/wiki/Mock-dependencies)
