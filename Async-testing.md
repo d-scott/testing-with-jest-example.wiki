@@ -35,4 +35,4 @@ describe('callMeWhenYouGetHome', () => {
 
 });
 ```
-All we've done is force the timeout that is created in `Person.callMeWhenYouGetHome` to complete instantly.
+All we've done is force the timeout that is created in `Person.callMeWhenYouGetHome` to complete instantly via a call to `jest.runAllTimers()`.
