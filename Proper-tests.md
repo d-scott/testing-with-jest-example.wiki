@@ -28,7 +28,7 @@ class Person {
 
     sayHello() {
         let result = 'Hello';
-        if (this._firstName) {
+        if (this._firstName && this._lastName) {
             result = `${result}, my name is ${this._firstName} ${this._lastName}`;
         }
         return result;
