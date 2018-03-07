@@ -36,3 +36,14 @@ describe('callMeWhenYouGetHome', () => {
 });
 ```
 All we've done is force the timeout that is created in `Person.callMeWhenYouGetHome` to complete instantly via a call to `jest.runAllTimers()`.
+
+If you _did_ want to test without faking the timers then you would obviously not call `jest.useFakeTimers` and utilise the `done` method similar to other testing frameworks:
+```javascript
+it('should eventually call the callback', done => {
+    const cb = jest.fn(() => {
+        expect(true);
+        done();
+    });
+    instance.callMeWhenYouGetHome(cb);
+});
+```
