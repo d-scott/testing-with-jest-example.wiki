@@ -34,7 +34,7 @@ it('should eventually resolve the Promise', () => {
     return expect(instance.promiseYoullTellMeWhenYouGetHome()).resolves.toEqual('I\'m home');
 });
 ```
-We can't do that with our example because you don't have the opportunity to call `jest.runAllTimers()` before running the expectation! Instead we have to store the Promise and then call `runAllTimers` - this resolves the Promise before the expectation test is run.
+We can't do that with our example because you don't have the opportunity to call `jest.runAllTimers()` before running the expectation! Instead we have to store the Promise and then call `runAllTimers` - this resolves the Promise before the expectation is run.
 
 ### Promise reject:
 How do we test a Promise rejection? Let's go back and adapt our `promiseYoullTellMeWhenYouGetHome` method:
