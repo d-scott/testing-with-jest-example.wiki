@@ -27,7 +27,7 @@ describe('promiseYoullTellMeWhenYouGetHome', () => {
 
 });
 ```
-If that looks a bit complicated, that's because it probably is. Unfortunately, because we're using setTimeout along with fake timers, we have to jump through a few hoops that would most likely be unnecessary when testing real world async code. For example, this is what we'd normally do to test a Promise:
+If that looks a bit complicated, that's because it probably is. Unfortunately, because we're using `setTimeout` along with fake timers, we have to jump through a few hoops that would most likely be unnecessary when testing real world async code. For example, this is what we'd normally do to test a Promise:
 ```javascript
 it('should eventually resolve the Promise', () => {
     expect.assertions(1);
