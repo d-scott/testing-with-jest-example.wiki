@@ -1,7 +1,7 @@
 ### Setup:
 Following on from the callback examples, we've already got fake timers set up. 
 
-### Promise:
+### Promise resolve:
 Add a new method to `Person.js`:
 ```javascript
 promiseYoullTellMeWhenYouGetHome() {
@@ -33,4 +33,13 @@ it('should eventually resolve the Promise', () => {
     expect.assertions(1);
     return expect(instance.promiseYoullTellMeWhenYouGetHome()).resolves.toEqual('I\'m home');
 });
+```
+We can't do that with our example because you don't have the opportunity to call `jest.runAllTimers()` before running the expectation! Instead we have to store the promise and then call `runAllTimers` - this resolves the Promise before the expectation test is run.
+
+### Promise reject:
+How do we test a Promise rejection? Let's go back and adapt our `promiseYoullTellMeWhenYouGetHome` method:
+```javascript
+promiseYoullTellMeWhenYouGetHome() {
+    
+}
 ```
