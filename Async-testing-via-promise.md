@@ -60,3 +60,4 @@ it('should eventually reject the Promise', () => {
     return expect(promise).rejects.toEqual('I forgot');
 });
 ```
+And that's it. Run your tests again - you should still have 100% coverage ;)
