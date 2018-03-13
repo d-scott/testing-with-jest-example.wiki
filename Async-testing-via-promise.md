@@ -39,7 +39,24 @@ We can't do that with our example because you don't have the opportunity to call
 ### Promise reject:
 How do we test a Promise rejection? Let's go back and adapt our `promiseYoullTellMeWhenYouGetHome` method:
 ```javascript
-promiseYoullTellMeWhenYouGetHome() {
-    
+promiseYoullTellMeWhenYouGetHome(shouldReject) {
+    return new Promise((resolve, reject) => {
+        setTimeout(() => {
+            if (shouldReject) {
+                reject('I forgot');
+            }
+            resolve('I\'m home');
+        }, 1000);
+    });
 }
+```
+Super simple, all we've done is add a `shouldReject` argument to the method definition, which if `true` will reject the Promise.
+Now add another test to our `promiseYoullTellMeWhenYouGetHome` describe block in `Person.test.js`:
+```javascript
+it('should eventually reject the Promise', () => {
+    expect.assertions(1);
+    const promise = instance.promiseYoullTellMeWhenYouGetHome(true);
+    jest.runAllTimers();
+    return expect(promise).rejects.toEqual('I forgot');
+});
 ```
