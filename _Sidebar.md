@@ -18,4 +18,6 @@
 
 [Mock dependencies WIP](https://github.com/d-scott/testing-with-jest-example/wiki/Mock-dependencies)
 
-[Testing React components WIP](https://github.com/d-scott/testing-with-jest-example/wiki/Testing-React-components)
+[Testing React components - Snapshots WIP](https://github.com/d-scott/testing-with-jest-example/wiki/Testing-React-components-Snapshots)
+
+[Testing React components - Enzyme WIP](https://github.com/d-scott/testing-with-jest-example/wiki/Testing-React-components-Enzyme)
