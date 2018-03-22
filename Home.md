@@ -1,1 +1,1 @@
-See contents panel on the right ;)
+See contents panel
