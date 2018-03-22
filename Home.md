@@ -1,1 +1,1 @@
-See contents panel
+Contents ->
