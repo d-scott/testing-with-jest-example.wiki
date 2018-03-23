@@ -80,4 +80,3 @@ describe('notifyMe', () => {
 
 });
 ```
-All tests should be passing and you should still have 100% coverage.
