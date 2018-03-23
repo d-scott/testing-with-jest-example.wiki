@@ -13,29 +13,29 @@ afterAll(() => {
 ### Callback:
 Add a new method to `Person.js`:
 ```javascript
-callMeWhenYouGetHome(cb) {
+callMe(cb) {
     setTimeout(() => {
-        cb('I\'m home');
+        cb('Callback');
     }, 1000);
 }
 ```
 All this does is sets a timeout within which we call our callback.
 
-Now add a test for `callMeWhenYouGetHome`. We're going to make use of Jest's mocking abilities here by using the built in `jest.fn()` method ([MORE INFO HERE](https://facebook.github.io/jest/docs/en/mock-functions.html)) to generate our callback:
+Now add a test for `callMe`. We're going to make use of Jest's mocking abilities here by using the built in `jest.fn()` method ([MORE INFO HERE](https://facebook.github.io/jest/docs/en/mock-functions.html)) to generate our callback:
 ```javascript
-describe('callMeWhenYouGetHome', () => {
+describe('callMe', () => {
 
     it('should eventually call the callback', () => {
         const cb = jest.fn();
-        instance.callMeWhenYouGetHome(cb);
+        instance.callMe(cb);
         jest.runAllTimers();
         expect(cb).toBeCalled();
-        expect(cb).toBeCalledWith('I\'m home');
+        expect(cb).toBeCalledWith('Callback');
     });
 
 });
 ```
-All we've done is force the timeout that is created in `Person.callMeWhenYouGetHome` to complete instantly via a call to `jest.runAllTimers()`.
+All we've done is force the timeout that is created in `Person.callMe` to complete instantly via a call to `jest.runAllTimers()`.
 
 If you _did_ want to test without faking the timers then you would obviously not call `jest.useFakeTimers` and utilise the `done` method similar to other testing frameworks:
 ```javascript
@@ -44,7 +44,7 @@ it('should eventually call the callback', done => {
         expect(true);
         done();
     });
-    instance.callMeWhenYouGetHome(cb);
+    instance.callMe(cb);
 });
 ```
 
@@ -57,23 +57,23 @@ import {EventEmitter} from 'events';
 class Person extends EventEmitter {
 ...
 ```
-And add a `notifyMeWhenYouGetHome` method that will trigger an event on a timeout:
+And add a `notifyMe` method that will trigger an event on a timeout:
 ```javascript
-notifyMeWhenYouGetHome() {
+notifyMe() {
     setTimeout(() => {
-        this.emit('IAmHomeEvent');
+        this.emit('Event');
     }, 1000);
 }
 ```
 
 Now add a test:
 ```javascript
-describe('notifyMeWhenYouGetHome', () => {
+describe('notifyMe', () => {
 
     it('should eventually call the listener', () => {
         const cb = jest.fn();
-        instance.on('IAmHomeEvent', cb);
-        instance.notifyMeWhenYouGetHome();
+        instance.on('Event', cb);
+        instance.notifyMe();
         jest.runAllTimers();
         expect(cb).toBeCalled();
     });
